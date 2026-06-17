@@ -141,8 +141,7 @@ Tushar Patil
 
 ## 📄 License
 
-MIT — free for educational and personal use.  
-**Credit "Data With Baraa" when sharing!**
+MIT — free for educational and personal use.
 
 ---
 
